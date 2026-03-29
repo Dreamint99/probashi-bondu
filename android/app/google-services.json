@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "222052879688",
+    "project_id": "probashi-bhondu",
+    "storage_bucket": "probashi-bhondu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:222052879688:android:bd2524cfa6ed33b084b77d",
+        "android_client_info": {
+          "package_name": "com.probashibondu.probashi_bondu"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "222052879688-1hofk37mon28esjljvotegogt8tq9sd8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.probashibondu.probashi_bondu",
+            "certificate_hash": "54ae4235ae27f7741b6be38d00dabf9010b21b95"
+          }
+        },
+        {
+          "client_id": "222052879688-32725dadms85kmtttoa1amqvg6j9bi69.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmG1Kl9xwNkwmgqNkLRBynjukHpMhjC-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "222052879688-32725dadms85kmtttoa1amqvg6j9bi69.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "222052879688-esl4jivmgtbk2l7caa88sbda9mbfm1aq.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.probashibondu.probashiBondu"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
